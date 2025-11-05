@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <title>Math Adventure - Protótipo</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.6.0/lib/p5.min.js"></script>
+  <style>
+    body { margin:0; background:#111; color:#fff; font-family: Arial, sans-serif; }
+    #gameContainer { display:flex; justify-content:center; align-items:flex-start; padding-top:8px; }
+    canvas { border: 6px solid #222; background:#6aa84f; display:block; }
+    #modal {
+      position: fixed; inset:0; display:flex; justify-content:center; align-items:center;
+      background: rgba(0,0,0,0.6); z-index: 50; visibility: hidden;
+    }
+    .panel {
+      background: #fff; color:#111; padding:18px; border-radius:8px; min-width:280px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.5);
+    }
+    .btn { padding:8px 12px; margin-top:8px; cursor:pointer; border-radius:6px; border:none; font-weight:600;}
+    .btn-primary { background:#2e86de; color:white; }
+    .btn-alt { background:#aaa; color:#111; margin-left:8px;}
+    #hud { position:fixed; left:12px; top:12px; color:white; background:rgba(0,0,0,0.35); padding:8px 10px; border-radius:6px; font-size:14px; }
+    #title { text-align:center; margin-bottom:6px; font-size:26px; letter-spacing:1px; color:#ffd966; text-shadow:0 2px 0 #000; }
+  </style>
+</head>
+<body>
+  <div id="gameContainer">
+    <!-- canvas created by p5 -->
+  </div>
+
+  <!-- modal para perguntas (baús) e tela inicial / créditos -->
+  <div id="modal">
+    <div class="panel" id="modalContent"></div>
+  </div>
+
+  <script src="sketch.js"></script>
+</body>
+</html>
